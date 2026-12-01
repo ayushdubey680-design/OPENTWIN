@@ -1,1 +1,1 @@
-# OPENTWIN
+OpenTwin: find the right AI tool for any job, its free open-source twin, and a safe AI toolkit (privacy check, scam check, prompt maker, resume match, answer check). Built with HTML, CSS and JavaScript.
