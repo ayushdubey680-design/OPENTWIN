@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formsubmit.co; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>OpenTwin | Find the right AI for every job, and its free twin</title>
+  <meta name="description" content="Official links to popular AI tools, which one to use for which work, and the free open-source alternative for each.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top"><i class="mark"></i>OpenTwin</a>
+    <nav class="pillnav" id="pillnav" aria-label="Pick a job category"></nav>
+    <div class="pillnav right">
+      <a class="pn-link" href="#toolkit">Toolkit</a>
+      <a class="pn-link" href="#tools">All tools</a>
+      <a class="pn-link hot" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <h1 class="sr">OpenTwin: the right AI for every job, and its free twin</h1>
+      <div class="layer" id="layerA"></div>
+      <div class="layer" id="layerB"></div>
+      <div class="pend" id="pend" aria-hidden="true"><i class="rope"></i><div class="bob" id="bob">C</div></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+    <section id="toolkit" class="band pink">
+      <div class="wrap">
+        <div class="head reveal">
+          <h2>Use AI without getting burned</h2>
+          <p class="sub">Five free checkers that run inside your browser. What you type here is never sent anywhere.</p>
+        </div>
+        <div id="kitTabs" class="jobs" role="group" aria-label="Choose a checker"></div>
+        <div id="kit" class="kit reveal" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="picker" class="band yellow">
+      <div class="wrap">
+        <div class="head reveal">
+          <h2>What do you want to get done?</h2>
+          <p class="sub">Pick a job. We show the best tool for it, and the free one if you do not want to pay.</p>
+        </div>
+        <div class="picker reveal">
+          <div id="jobs" class="jobs" role="group" aria-label="Choose a job"></div>
+          <div id="result" class="result" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="band paper">
+      <div class="wrap">
+        <div class="head reveal">
+          <h2>All the tools, side by side</h2>
+          <p class="sub">Each card has the official site on top and its free twin below. Both links always work.</p>
+        </div>
+        <div class="toolbar reveal">
+          <input id="search" type="search" placeholder="Search by name or job" aria-label="Search AI tools" autocomplete="off">
+          <div id="filters" class="chips" role="group" aria-label="Filter by category"></div>
+        </div>
+        <div id="grid" class="grid"></div>
+        <p id="empty" class="empty" hidden>Nothing matches that. Try a shorter word, or pick All.</p>
+      </div>
+    </section>
+
+    <section id="engineering" class="band ink">
+      <div class="wrap">
+        <div class="head reveal">
+          <h2>Where this helps on a real project</h2>
+          <p class="sub">Four everyday jobs on engineering and construction work that free models can already handle.</p>
+        </div>
+        <div id="useCases" class="tiles"></div>
+      </div>
+    </section>
+
+    <section id="local" class="band orange">
+      <div class="wrap">
+        <div class="head reveal">
+          <h2>Run open models on your own laptop</h2>
+          <p class="sub">No subscription, and your files stay on your machine.</p>
+        </div>
+        <div id="localGrid" class="three"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="band blue">
+      <div class="wrap contact-box reveal">
+        <div class="contact-left">
+          <h2>Got an idea, or found a broken link? Tell me.</h2>
+          <p>I read every message. Suggest a tool, report a wrong link, or just say hello.</p>
+          <a class="mail" id="mailLink" href="mailto:ayushdubey680@gmail.com">ayushdubey680@gmail.com</a>
+          <button class="btn light" id="copyBtn" type="button">Copy email</button>
+        </div>
+        <form class="form" id="form" novalidate>
+          <label>Your name
+            <input name="name" type="text" placeholder="Rahul Sharma" maxlength="80" autocomplete="name" required>
+          </label>
+          <label>Your email
+            <input name="email" type="email" placeholder="you@example.com" maxlength="120" autocomplete="email" required>
+          </label>
+          <label>Message
+            <textarea name="message" rows="5" placeholder="What should I add or fix?" maxlength="2000" required></textarea>
+          </label>
+          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn yellow big" id="sendBtn" type="submit">Send message <span>&#8599;</span></button>
+          <p class="form-note" id="formStatus" role="status">Your message goes straight to my inbox.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="logo"><i class="mark"></i>OpenTwin</p>
+    <p>Built by Ayush with HTML, CSS and JavaScript. Links go to official sites. Check each model's licence before commercial use.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
